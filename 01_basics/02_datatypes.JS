@@ -1,6 +1,6 @@
-"use strict"//treat  all JS code as newer version
-
-
+"use strict";//treat  all JS code as newer version
+//alert(3+3) // we are using nodejs, not web browser
+//code readability should be high
 let name ="onebyezero"
 let age= 21
 let state;
